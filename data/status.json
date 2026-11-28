@@ -1,11 +1,31 @@
 {
-  "as_of_date": "2026-11-25",
-  "checked_at": "2026-11-25T15:54:26Z",
+  "as_of_date": "2026-11-29",
+  "checked_at": "2026-11-28T19:21:05Z",
   "closed_trails": [
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "3 Ca du Puncin"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "Indiano Trail"
+    },
+    {
+      "area": "MELOGNO AREA",
+      "note": "",
+      "trail": "176 Bric Merizzo"
+    },
     {
       "area": "MELOGNO AREA",
       "note": "",
       "trail": "179 Fast and Furious"
+    },
+    {
+      "area": "MELOGNO AREA",
+      "note": "",
+      "trail": "180 Isallo Extasi"
     },
     {
       "area": "SPOTORNO AREA",
@@ -28,14 +48,19 @@
       "trail": "441 Trail del Boccion"
     },
     {
-      "area": "BARDINETO AREA",
+      "area": "MALLARE AREA",
       "note": "",
-      "trail": "501 Dondella"
+      "trail": "447 Black Mamba"
     },
     {
       "area": "BARDINETO AREA",
       "note": "",
-      "trail": "507 Green River"
+      "trail": "all trails in the area"
+    },
+    {
+      "area": "OSIGLIA AREA",
+      "note": "",
+      "trail": "all trails in the area"
     },
     {
       "area": "VAL NEVA AREA",
@@ -63,22 +88,112 @@
       "trail": "609 Guidone pt.2"
     },
     {
-      "area": "OSIGLIA AREA",
+      "area": "MANIE AREA",
       "note": "",
-      "trail": "all trails in the area"
-    }
-  ],
-  "generated_at": "2026-11-25T15:54:26Z",
-  "notices": [
-    {
-      "date": "2026-11-25",
-      "text": "IN ADDITION to those already mentioned for the hunting trip, please note that the following trails will be CLOSED on Wednesday, 25th November\n\nMANIE AREA: 3 Ca du Puncin - Indiano Trail***\nMELOGNO AREA: 179 Fast and Furious***\nSPOTORNO AREA: 303 Express Bridge***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion***\nBARDINETO AREA: 501 Dondella - 507 Green River***\nVAL NEVA AREA: 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
-      "title": "TRAIL STATUS - 25th NOVEMBER 2026"
+      "trail": "1 24H"
     },
     {
-      "date": "2026-11-25",
-      "text": "On Wednesday, 25th November, the following trails will be CLOSED for a hunting trip:\n\nMANIE AREA: 10 Briga Destra - 11 Briga Sinistra***\nORCO-VEZZI AREA: 133 Rocche Gianche - 136 Colla San Giacomo-Rocche Gianche - 137 Variante Rocche Bianche - 139 Tagliate\nVAL NEVA AREA: 537 Ca du Campo - 541 Parpage\n\n*********************************************************************************************************************************\n\nAny updates regarding the areas not yet included will be communicated as soon as they become available.",
-      "title": "!! UPDATE HUNTING TRIP - 25th NOVEMBER, 2026"
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "5 DH Donne"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "6 DH Uomini"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "8 Semaforo"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "9 Acquaviva"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "15 Sentiero Amico"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "20 Fornaci"
+    },
+    {
+      "area": "MELOGNO AREA",
+      "note": "",
+      "trail": "177 Tagliego"
+    },
+    {
+      "area": "CAPRAZOPPA AREA",
+      "note": "",
+      "trail": "Milin"
+    },
+    {
+      "area": "CAPRAZOPPA AREA",
+      "note": "",
+      "trail": "Metano Trail"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "337 Scoglio di Venso"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "339 Trincea"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "340 Blu Pervinca"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "La Cava"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "Criceto"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "341 Oltre Finale"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "342 Titalana"
+    },
+    {
+      "area": "VAL NEVA AREA",
+      "note": "",
+      "trail": "537 Ca du Campu"
+    },
+    {
+      "area": "VAL NEVA AREA",
+      "note": "",
+      "trail": "541 Parpage"
+    }
+  ],
+  "generated_at": "2026-11-28T19:21:05Z",
+  "notices": [
+    {
+      "date": "2026-11-29",
+      "text": "IN ADDITION to those already mentioned for the hunting trip, please note that the following trails will be CLOSED on Sunday, 29th November.  ********\n\nWe ask everyone to take care due to the possible presence of ice along all trails.********\n\nMANIE AREA: 3 Ca du Puncin - Indiano Trail***\nMELOGNO AREA: 176 Bric Merizzo -179 Fast and Furious - 180 Isallo Extasi***\nSPOTORNO AREA: 303 Express Bridge***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 447 Black Mamba***\nBARDINETO AREA: all trails in the area***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention..",
+      "title": "TRAIL STATUS - 29th NOVEMBER 2026"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "On Sunday, 29th November, the following trails will be CLOSED for a hunting trip:\n\nMANIE AREA: 1 24H - 5 DH Donne - 6 DH Uomini - 8 Semaforo - 9 Acquaviva - 15 Sentiero Amico - 20 Fornaci***\nMELOGNO AREA: 177 Tagliego***\nCAPRAZOPPA AREA: Milin - Metano Trail***\nRANZI AREA: 337 Scoglio di Venso - 339 Trincea - 340 Blu Pervinca - La Cava - Criceto***\nMONTE CARMO AREA: 341 Oltre Finale - 342 Titalana***\nVAL NEVA AREA: 537 Ca du Campu - 541 Parpage\n\n*********************************************************************************************************************************\n\nHiking: Balcone sul Mare, Sentiero del Pellegrino, and 24H trails will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nWe will share any updates on areas not yet included tomorrow morning.",
+      "title": "HUNTING TRIP - 29th NOVEMBER, 2026"
     },
     {
       "date": "2026-11-22",
@@ -88,7 +203,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 13,
+    "closed_count": 36,
     "state": "partial"
   }
 }
