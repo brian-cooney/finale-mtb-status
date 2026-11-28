@@ -50,11 +50,17 @@ DEFAULT_OUT = Path(__file__).resolve().parent.parent / "data" / "status.json"
 # scraper is alive without a commit every run.
 MAX_CHECK_AGE = dt.timedelta(hours=6)
 
-# A run of 6+ asterisks marks the end of the trail list and the start of
-# boilerplate ("For updates ... follow our Telegram channel ...").
-BOILERPLATE_SEP = re.compile(r"\*{6,}")
+# A line made only of 6+ asterisks marks the end of the trail list and the
+# start of boilerplate ("For updates ... follow our Telegram channel ...").
+# Inline runs ("...on Sunday.  ********") are paragraph decoration in the
+# preamble, not the separator.
+BOILERPLATE_SEP = re.compile(r"^[ \t]*\*{6,}[ \t]*$", re.MULTILINE)
 # Segment separator between areas inside the trail list ("AREA A: x*** AREA B: y").
 AREA_SEP = re.compile(r"\*{2,}")
+# Trails within an area: "176 Bric Merizzo -179 Fast and Furious - 180 Isallo".
+# The source is inconsistent about spacing, so a dash with whitespace on
+# either side counts; an unspaced hyphen inside a name ("X-Trail") does not.
+TRAIL_SEP = re.compile(r"\s+[-–]\s*|[-–]\s+")
 NOTE_RE = re.compile(r"\(([^)]*)\)\s*$")
 FULL_CLOSURE_RE = re.compile(
     r"\b(all|entire|whole)\b.{0,40}\b(trails?|network|region)\b.{0,40}\bclos",
@@ -119,7 +125,7 @@ def parse_trail_list(trail_block: str) -> list[dict]:
         # Guard against prose sentences that happen to contain a colon.
         if len(area.split()) > 5 or not area:
             continue
-        for trail_raw in re.split(r"\s+-\s+|\s+–\s+", trails_raw):
+        for trail_raw in TRAIL_SEP.split(trails_raw):
             trail = _clean(trail_raw)
             if not trail:
                 continue
@@ -128,8 +134,10 @@ def parse_trail_list(trail_block: str) -> list[dict]:
             if note_m:
                 note = _clean(note_m.group(1))
                 trail = _clean(trail[: note_m.start()])
-            if trail:
-                closed.append({"area": area, "trail": trail, "note": note})
+            record = {"area": area, "trail": trail, "note": note}
+            if trail and record not in closed:
+                # The source sometimes repeats an area line verbatim.
+                closed.append(record)
     return closed
 
 
@@ -153,6 +161,24 @@ def looks_like_daily_status(notice: dict) -> bool:
     return "trail status" in hay or bool(
         re.search(r"following trails.{0,30}clos", hay)
     )
+
+
+def closures_from_notice(notice: dict) -> list[dict] | None:
+    """Closed trails listed in a notice, or None if it has no list at all.
+
+    An empty list means the notice reads like a trail list but nothing parsed,
+    which usually means the source format changed.
+    """
+    head = BOILERPLATE_SEP.split(notice["text"], maxsplit=1)[0]
+    looks_like_list = "***" in head or re.search(
+        r"following trails\b.{0,40}\bclos", head, re.IGNORECASE
+    )
+    if not looks_like_list:
+        return None
+    # Drop the "Please note that ... will be CLOSED ...:" preamble.
+    preamble = re.search(r":\s*\n", head)
+    list_text = head[preamble.end():] if preamble else head
+    return parse_trail_list(list_text)
 
 
 def derive_state(closed_trails: list[dict], notice: dict | None) -> str:
@@ -197,19 +223,23 @@ def build_status(html: str, *, now: dt.datetime | None = None) -> dict:
 
     closed_trails: list[dict] = []
     if daily:
-        head = BOILERPLATE_SEP.split(daily["text"], maxsplit=1)[0]
-        looks_like_list = "***" in head or re.search(
-            r"following trails\b.{0,40}\bclos", head, re.IGNORECASE
-        )
-        if looks_like_list:
-            # Drop the "Please note that ... will be CLOSED ...:" preamble.
-            preamble = re.search(r":\s*\n", head)
-            list_text = head[preamble.end():] if preamble else head
-            closed_trails = parse_trail_list(list_text)
-            if not closed_trails:
-                raise ScrapeError(
-                    "daily status notice found but no trails parsed from it"
-                )
+        found = closures_from_notice(daily)
+        if found is not None and not found:
+            raise ScrapeError(
+                "daily status notice found but no trails parsed from it"
+            )
+        closed_trails = found or []
+        # Other closure notices for the same day (e.g. a "HUNTING TRIP" card
+        # that the daily bulletin says it comes "IN ADDITION to") add to the
+        # list. They are best-effort: one we cannot structure is skipped.
+        for other in notices:
+            if other is daily or other["date"] != daily["date"]:
+                continue
+            if not looks_like_daily_status(other):
+                continue
+            for record in closures_from_notice(other) or []:
+                if record not in closed_trails:
+                    closed_trails.append(record)
 
     as_of = None
     if source_notice and source_notice["date"]:

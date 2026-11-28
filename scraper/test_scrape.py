@@ -44,6 +44,28 @@ check("real: newest notice first", s["notices"][0]["date"] == "2026-08-28")
 check("real: generated_at stamped from now", s["generated_at"] == "2026-08-28T18:00:00Z")
 check("real: checked_at stamped from now", s["checked_at"] == "2026-08-28T18:00:00Z")
 
+# --- Nov 2026 format: inline "********" in preamble, unspaced dashes ---------
+s = scrape.build_status(
+    (FIX / "live-bike-2026-11-29.html").read_text(encoding="utf-8"),
+    now=dt.datetime(2026, 11, 28, 18, 0, tzinfo=dt.timezone.utc),
+)
+check("nov: state partial", s["summary"]["state"] == "partial", str(s["summary"]))
+trails = {(t["area"], t["trail"]) for t in s["closed_trails"]}
+check("nov: daily + same-day hunting closures merged",
+      s["summary"]["closed_count"] == 17 + 19, str(s["summary"]))
+check("nov: hunting-trip trail included", ("MANIE AREA", "5 DH Donne") in trails)
+check("nov: last hunting line (no trailing ***) included",
+      ("VAL NEVA AREA", "541 Parpage") in trails)
+check("nov: hunting boilerplate not parsed as trails",
+      not any("hiking" in t["trail"].lower() for t in s["closed_trails"]))
+check("nov: '-179' split from previous trail",
+      ("MELOGNO AREA", "179 Fast and Furious") in trails
+      and ("MELOGNO AREA", "176 Bric Merizzo") in trails)
+check("nov: repeated area line deduped",
+      sum(t["area"] == "OSIGLIA AREA" for t in s["closed_trails"]) == 1)
+check("nov: no boilerplate leaked",
+      not any("whatsapp" in t["trail"].lower() for t in s["closed_trails"]))
+
 # --- all trails open -------------------------------------------------------
 s = load("all-open.html")
 check("all-open: state open", s["summary"]["state"] == "open", str(s["summary"]))
