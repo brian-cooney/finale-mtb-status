@@ -1,7 +1,12 @@
 {
   "as_of_date": "2026-12-01",
-  "checked_at": "2026-12-01T06:34:54Z",
+  "checked_at": "2026-12-01T14:16:07Z",
   "closed_trails": [
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "3 Ca du Puncin"
+    },
     {
       "area": "MELOGNO AREA",
       "note": "",
@@ -78,7 +83,7 @@
       "trail": "609 Guidone pt.2"
     }
   ],
-  "generated_at": "2026-12-01T06:34:54Z",
+  "generated_at": "2026-12-01T14:16:07Z",
   "notices": [
     {
       "date": "2026-12-01",
@@ -93,7 +98,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 15,
+    "closed_count": 16,
     "state": "partial"
   }
 }
