@@ -129,6 +129,23 @@ with tempfile.TemporaryDirectory() as _td:
     scrape.main(["--from-file", live, "--out", str(out)])
     check("main: no rewrite while checked_at is fresh", out.read_text() == before)
 
+# --- preamble ending in a full stop (1 Dec 2026) -------------------------------
+dec1 = {
+    "date": "2026-12-01",
+    "title": "TRAIL STATUS - 1st DECEMBER 2026",
+    "text": (
+        "Please note that the following trails will be CLOSED on Tuesday, 1st December.\n\n"
+        "MANIE AREA: 3 Ca du Puncin***\n"
+        "MELOGNO AREA: 176 Bric Merizzo -179 Fast and Furious - 180 Isallo Extasi***\n"
+        "BARDINETO AREA: all trails in the area***\n\n"
+        "*******************************************\n\nFor updates follow our channel."
+    ),
+}
+dec1_trails = [(t["area"], t["trail"]) for t in scrape.closures_from_notice(dec1)]
+check("dec1: first area after a full-stop preamble is kept",
+      ("MANIE AREA", "3 Ca du Puncin") in dec1_trails, str(dec1_trails))
+check("dec1: 5 closures", len(dec1_trails) == 5, str(dec1_trails))
+
 print()
 if failures:
     print(f"{len(failures)} failing: {', '.join(failures)}")

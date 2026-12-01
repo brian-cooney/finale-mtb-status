@@ -121,7 +121,10 @@ def parse_trail_list(trail_block: str) -> list[dict]:
         if not segment or ":" not in segment:
             continue
         area, _, trails_raw = segment.partition(":")
-        area = _clean(area).upper()
+        # The area name is on the colon's own line: a preamble that ends with a
+        # full stop instead of a colon ("... CLOSED on Tuesday, 1st December.")
+        # stays in the first segment and must not swallow "MANIE AREA".
+        area = _clean(area.rsplit("\n", 1)[-1]).upper()
         # Guard against prose sentences that happen to contain a colon.
         if len(area.split()) > 5 or not area:
             continue
