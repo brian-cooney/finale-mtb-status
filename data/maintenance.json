@@ -1,8 +1,27 @@
 {
-  "checked_at": "2026-12-04T04:58:06Z",
-  "generated_at": "2026-12-01T14:39:15Z",
+  "checked_at": "2026-12-04T13:59:23Z",
+  "generated_at": "2026-12-04T13:59:23Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-04",
+      "post": 4201,
+      "trails": [
+        {
+          "area": "RANZI AREA",
+          "trail": "all trails in the area"
+        },
+        {
+          "area": "CAPRAZOPPA AREA",
+          "trail": "all trails in the area"
+        },
+        {
+          "area": "VAL NEVA AREA",
+          "trail": "534 Euforia"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4201"
+    },
     {
       "date": "2026-12-01",
       "post": 4198,
