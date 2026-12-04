@@ -1,11 +1,46 @@
 {
-  "as_of_date": "2026-12-04",
-  "checked_at": "2026-12-04T13:59:23Z",
+  "as_of_date": "2026-12-05",
+  "checked_at": "2026-12-04T21:55:19Z",
   "closed_trails": [
     {
       "area": "MANIE AREA",
       "note": "",
+      "trail": "2 Ponti Romani"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
       "trail": "3 Ca du Puncin"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "4 Sentiero dei Ciechi"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "12 Polveriera"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "14 Andrassa pt. 1"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "17 Anello dell'Arma"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "18 Cave"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "22 Andrassa pt 2"
     },
     {
       "area": "MELOGNO AREA",
@@ -21,6 +56,11 @@
       "area": "MELOGNO AREA",
       "note": "",
       "trail": "180 Isallo Extasi"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "291 Mao Crest"
     },
     {
       "area": "SPOTORNO AREA",
@@ -41,6 +81,11 @@
       "area": "MALLARE AREA",
       "note": "",
       "trail": "441 Trail del Boccion"
+    },
+    {
+      "area": "MALLARE AREA",
+      "note": "",
+      "trail": "446 Carbonera"
     },
     {
       "area": "MALLARE AREA",
@@ -83,12 +128,17 @@
       "trail": "609 Guidone pt.2"
     }
   ],
-  "generated_at": "2026-12-04T04:58:06Z",
+  "generated_at": "2026-12-04T21:55:19Z",
   "notices": [
     {
-      "date": "2026-12-04",
-      "text": "Please note that the following trails will be CLOSED on Friday, 4th December.\n\nMANIE AREA: 3 Ca du Puncin***\nMELOGNO AREA: 176 Bric Merizzo -179 Fast and Furious - 180 Isallo Extasi***\nSPOTORNO AREA: 303 Express Bridge***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 447 Black Mamba***\nBARDINETO AREA: all trails in the area***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
-      "title": "TRAIL STATUS - 4th DECEMBER 2026"
+      "date": "2026-12-05",
+      "text": "Saturday, 5th December, the following trails will be CLOSED due to a special hunting trip:\n\nMANIE AREA: 2 Ponti Romani - 3 Ca du Puncin - 4 Sentiero dei Ciechi - 12 Polveriera - 14 Andrassa pt. 1 - 17 Anello dell'Arma - 18 Cave - 22 Andrassa pt 2\n\n*********************************************************************************************************************************\n\nHiking: Ponti Romani trail and the Arma delle Manie area will be affected by a hunting trip",
+      "title": "SPECIAL HUNTING TRIP - 5th DECEMBER 2026"
+    },
+    {
+      "date": "2026-12-05",
+      "text": "IN ADDITION to those already mentioned for the special hunting trip, please note that the following trails will be CLOSED on Saturday, 5th December.\n\nMANIE AREA: 3 Ca du Puncin***\nMELOGNO AREA: 176 Bric Merizzo -179 Fast and Furious - 180 Isallo Extasi***\nSPOTORNO AREA: 291 Mao Crest - 303 Express Bridge***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: all trails in the area***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
+      "title": "TRAIL STATUS - 5th DECEMBER 2026"
     },
     {
       "date": "2026-11-22",
@@ -98,7 +148,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 16,
+    "closed_count": 25,
     "state": "partial"
   }
 }
