@@ -1,46 +1,11 @@
 {
-  "as_of_date": "2026-12-05",
-  "checked_at": "2026-12-05T12:25:08Z",
+  "as_of_date": "2026-12-06",
+  "checked_at": "2026-12-05T20:47:03Z",
   "closed_trails": [
     {
       "area": "MANIE AREA",
       "note": "",
-      "trail": "2 Ponti Romani"
-    },
-    {
-      "area": "MANIE AREA",
-      "note": "",
       "trail": "3 Ca du Puncin"
-    },
-    {
-      "area": "MANIE AREA",
-      "note": "",
-      "trail": "4 Sentiero dei Ciechi"
-    },
-    {
-      "area": "MANIE AREA",
-      "note": "",
-      "trail": "12 Polveriera"
-    },
-    {
-      "area": "MANIE AREA",
-      "note": "",
-      "trail": "14 Andrassa pt. 1"
-    },
-    {
-      "area": "MANIE AREA",
-      "note": "",
-      "trail": "17 Anello dell'Arma"
-    },
-    {
-      "area": "MANIE AREA",
-      "note": "",
-      "trail": "18 Cave"
-    },
-    {
-      "area": "MANIE AREA",
-      "note": "",
-      "trail": "22 Andrassa pt 2"
     },
     {
       "area": "MELOGNO AREA",
@@ -95,7 +60,32 @@
     {
       "area": "BARDINETO AREA",
       "note": "",
-      "trail": "all trails in the area"
+      "trail": "501 Dondella"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "502 Cormore"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "504 Pianfieno"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "505 Pagliarina"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "506 Avioai"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "507 Green River"
     },
     {
       "area": "OSIGLIA AREA",
@@ -126,19 +116,89 @@
       "area": "VADO LIGURE AREA",
       "note": "",
       "trail": "609 Guidone pt.2"
-    }
-  ],
-  "generated_at": "2026-12-04T21:55:19Z",
-  "notices": [
-    {
-      "date": "2026-12-05",
-      "text": "Saturday, 5th December, the following trails will be CLOSED due to a special hunting trip:\n\nMANIE AREA: 2 Ponti Romani - 3 Ca du Puncin - 4 Sentiero dei Ciechi - 12 Polveriera - 14 Andrassa pt. 1 - 17 Anello dell'Arma - 18 Cave - 22 Andrassa pt 2\n\n*********************************************************************************************************************************\n\nHiking: Ponti Romani trail and the Arma delle Manie area will be affected by a hunting trip",
-      "title": "SPECIAL HUNTING TRIP - 5th DECEMBER 2026"
     },
     {
-      "date": "2026-12-05",
-      "text": "IN ADDITION to those already mentioned for the special hunting trip, please note that the following trails will be CLOSED on Saturday, 5th December.\n\nMANIE AREA: 3 Ca du Puncin***\nMELOGNO AREA: 176 Bric Merizzo -179 Fast and Furious - 180 Isallo Extasi***\nSPOTORNO AREA: 291 Mao Crest - 303 Express Bridge***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: all trails in the area***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
-      "title": "TRAIL STATUS - 5th DECEMBER 2026"
+      "area": "ORCO-VEZZI AREA",
+      "note": "",
+      "trail": "133 Rocche Gianche"
+    },
+    {
+      "area": "ORCO-VEZZI AREA",
+      "note": "",
+      "trail": "136 Colla San Giacomo-Rocche Gianche"
+    },
+    {
+      "area": "ORCO-VEZZI AREA",
+      "note": "",
+      "trail": "137 Variante Rocche Bianche"
+    },
+    {
+      "area": "ORCO-VEZZI AREA",
+      "note": "",
+      "trail": "139 Tagliate"
+    },
+    {
+      "area": "MELOGNO AREA",
+      "note": "already reported as closed",
+      "trail": "176 Bric Merizzo"
+    },
+    {
+      "area": "CAPRAZOPPA AREA",
+      "note": "",
+      "trail": "all trails in the area"
+    },
+    {
+      "area": "MADONNA DELLA GUARDIA AREA",
+      "note": "",
+      "trail": "259 Collarina originale"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "already reported as closed due to a fallen tree",
+      "trail": "291 Mao Crest"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "293 Bric Colombino"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "297 Via Laiolo"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "349 Carmo per Sempre"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "355 XC Giustenice"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "362 Hell Boy 2"
+    },
+    {
+      "area": "MALLARE AREA",
+      "note": "already reported as closed due to tree cutting",
+      "trail": "441 Trail del Boccion"
+    }
+  ],
+  "generated_at": "2026-12-05T20:47:03Z",
+  "notices": [
+    {
+      "date": "2026-12-06",
+      "text": "IN ADDITION to those already mentioned for the hunting trip, please note that the following trails will be CLOSED on Sunday, 6th December.\n\nMANIE AREA: 3 Ca du Puncin***\nMELOGNO AREA: 176 Bric Merizzo -179 Fast and Furious - 180 Isallo Extasi***\nSPOTORNO AREA: 291 Mao Crest - 303 Express Bridge***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore - 504 Pianfieno - 505 Pagliarina - 506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
+      "title": "TRAIL STATUS - 6th DECEMBER 2026"
+    },
+    {
+      "date": "2026-12-06",
+      "text": "On Sunday, 6th December, the following trails will be CLOSED for a hunting trip:\n\nORCO-VEZZI AREA: 133 Rocche Gianche - 136 Colla San Giacomo-Rocche Gianche - 137 Variante Rocche Bianche - 139 Tagliate***\nMELOGNO AREA: 176 Bric Merizzo (already reported as closed)***\nCAPRAZOPPA AREA: all trails in the area***\nMADONNA DELLA GUARDIA AREA: 259 Collarina originale***\nSPOTORNO AREA: 291 Mao Crest (already reported as closed due to a fallen tree) - 293 Bric Colombino - 297 Via Laiolo***\nMONTE CARMO AREA: 349 Carmo per Sempre - 355 XC Giustenice - 362 Hell Boy 2***\nMALLARE AREA: 441 Trail del Boccion (already reported as closed due to tree cutting)\n\n*********************************************************************************************************************************\n\nHiking: all trails in the Caprazoppa area trail will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nWe will share any updates on areas not yet included tomorrow morning.",
+      "title": "HUNTING TRIP - 6th DECEMBER, 2026"
     },
     {
       "date": "2026-11-22",
@@ -148,7 +208,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 25,
+    "closed_count": 37,
     "state": "partial"
   }
 }
