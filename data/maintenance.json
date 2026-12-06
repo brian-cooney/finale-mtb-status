@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-05T20:47:03Z",
-  "generated_at": "2026-12-04T13:59:23Z",
+  "checked_at": "2026-12-06T02:03:31Z",
+  "generated_at": "2026-12-06T02:03:31Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -196,36 +196,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4152"
-    },
-    {
-      "date": "2026-11-14",
-      "post": 4139,
-      "trails": [
-        {
-          "area": "SPOTORNO AREA",
-          "trail": "298 La Rete"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4139"
-    },
-    {
-      "date": "2026-11-14",
-      "post": 4138,
-      "trails": [
-        {
-          "area": "CACCIATORE AREA",
-          "trail": "255 Cacciatore"
-        },
-        {
-          "area": "MONTE CARMO AREA",
-          "trail": "343 RocknRolla"
-        },
-        {
-          "area": "VAL NEVA AREA",
-          "trail": "540 Scravaion"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4138"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
