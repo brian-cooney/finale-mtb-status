@@ -1,8 +1,23 @@
 {
-  "checked_at": "2026-12-07T01:23:30Z",
-  "generated_at": "2026-12-06T02:03:31Z",
+  "checked_at": "2026-12-07T10:15:13Z",
+  "generated_at": "2026-12-07T10:15:13Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-07",
+      "post": 4210,
+      "trails": [
+        {
+          "area": "NATO BASE AREA",
+          "trail": "94 Madre Natura"
+        },
+        {
+          "area": "NATO BASE AREA",
+          "trail": "101 Ingegnere"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4210"
+    },
     {
       "date": "2026-12-04",
       "post": 4201,
