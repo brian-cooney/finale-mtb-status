@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T21:59:53Z",
-  "generated_at": "2026-12-07T10:15:13Z",
+  "checked_at": "2026-12-09T06:36:00Z",
+  "generated_at": "2026-12-09T06:36:00Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -184,33 +184,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4158"
-    },
-    {
-      "date": "2026-11-17",
-      "post": 4152,
-      "trails": [
-        {
-          "area": "NATO BASE AREA",
-          "trail": "97 115"
-        },
-        {
-          "area": "MONTE CARMO AREA",
-          "trail": "341 Oltre Finale"
-        },
-        {
-          "area": "VAL NEVA AREA",
-          "trail": "530 Tobogazzo"
-        },
-        {
-          "area": "VAL NEVA AREA",
-          "trail": "531 Trail della Foglia"
-        },
-        {
-          "area": "VAL NEVA AREA",
-          "trail": "540 Scravaion"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4152"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
