@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-09T22:04:08Z",
-  "generated_at": "2026-12-09T22:04:08Z",
+  "checked_at": "2026-12-10T10:36:54Z",
+  "generated_at": "2026-12-10T10:36:54Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -180,29 +180,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4160"
-    },
-    {
-      "date": "2026-11-18",
-      "post": 4158,
-      "trails": [
-        {
-          "area": "NATO BASE AREA",
-          "trail": "all trails in the area"
-        },
-        {
-          "area": "VADO LIGURE AREA",
-          "trail": "600 Tecci"
-        },
-        {
-          "area": "VAL NEVA AREA",
-          "trail": "531 Trail della Foglia"
-        },
-        {
-          "area": "BARDINETO AREA",
-          "trail": "all trails in the area"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4158"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
