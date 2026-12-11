@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-10T10:36:54Z",
-  "generated_at": "2026-12-10T10:36:54Z",
+  "checked_at": "2026-12-11T04:08:48Z",
+  "generated_at": "2026-12-11T04:08:48Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -157,29 +157,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4163"
-    },
-    {
-      "date": "2026-11-19",
-      "post": 4160,
-      "trails": [
-        {
-          "area": "NATO BASE AREA",
-          "trail": "95 Crestino pt.1"
-        },
-        {
-          "area": "NATO BASE AREA",
-          "trail": "96 Crestino pt.2"
-        },
-        {
-          "area": "MANIE AREA",
-          "trail": "14 Andrassa pt.1"
-        },
-        {
-          "area": "MANIE AREA",
-          "trail": "22 Andrassa pt.2"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4160"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
