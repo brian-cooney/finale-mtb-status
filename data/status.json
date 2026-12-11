@@ -1,6 +1,6 @@
 {
-  "as_of_date": "2026-12-11",
-  "checked_at": "2026-12-11T04:08:48Z",
+  "as_of_date": "2026-12-12",
+  "checked_at": "2026-12-11T21:12:58Z",
   "closed_trails": [
     {
       "area": "MANIE AREA",
@@ -101,14 +101,54 @@
       "area": "VADO LIGURE AREA",
       "note": "",
       "trail": "609 Guidone pt.2"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "2 Ponti Romani"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "4 Sentiero dei Ciechi"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "12 Polveriera"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "14 Andrassa pt. 1"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "17 Anello dell'Arma"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "18 Cave"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "22 Andrassa pt 2"
     }
   ],
-  "generated_at": "2026-12-11T04:08:48Z",
+  "generated_at": "2026-12-11T21:12:58Z",
   "notices": [
     {
-      "date": "2026-12-11",
-      "text": "Please note that the following trails will be CLOSED on Friday, 11th December.*********\n\nWe remind everyone to be careful of possible icy conditions along all trails.********\n\nMANIE AREA: 3 Ca du Puncin***\nSPOTORNO AREA: 291 Mao Crest***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore - 505 Pagliarina - 506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 530 Tobogazzo - 531 Trail della Foglia - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
-      "title": "TRAIL STATUS - 11th DECEMBER 2026"
+      "date": "2026-12-12",
+      "text": "IN ADDITION to those already mentioned for the special hunting trip, please note that the following trails will be CLOSED on Saturday, 12th December.*********\n\nWe remind everyone to be careful of possible icy conditions along all trails.********\n\nMANIE AREA: 3 Ca du Puncin***\nSPOTORNO AREA: 291 Mao Crest***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore - 505 Pagliarina - 506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 530 Tobogazzo - 531 Trail della Foglia - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
+      "title": "TRAIL STATUS - 12th DECEMBER 2026"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Saturday, 12th December, the following trails will be CLOSED due to a special hunting trip:\n\nMANIE AREA: 2 Ponti Romani - 3 Ca du Puncin - 4 Sentiero dei Ciechi - 12 Polveriera - 14 Andrassa pt. 1 - 17 Anello dell'Arma - 18 Cave - 22 Andrassa pt 2\n\n*********************************************************************************************************************************\n\nHiking: Ponti Romani trail and the Arma delle Manie area will be affected by a hunting trip",
+      "title": "SPECIAL HUNTING TRIP - 12th DECEMBER 2026"
     },
     {
       "date": "2026-11-22",
@@ -118,7 +158,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 20,
+    "closed_count": 27,
     "state": "partial"
   }
 }
