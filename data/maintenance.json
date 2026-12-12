@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-11T21:12:59Z",
-  "generated_at": "2026-12-11T04:08:48Z",
+  "checked_at": "2026-12-12T11:19:24Z",
+  "generated_at": "2026-12-12T11:19:24Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -142,21 +142,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4171"
-    },
-    {
-      "date": "2026-11-20",
-      "post": 4163,
-      "trails": [
-        {
-          "area": "SAN BERNARDINO AREA",
-          "trail": "51 Dolmen"
-        },
-        {
-          "area": "NATO BASE AREA",
-          "trail": "101 Ingegnere"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4163"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
