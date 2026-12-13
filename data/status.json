@@ -1,6 +1,6 @@
 {
-  "as_of_date": "2026-12-12",
-  "checked_at": "2026-12-12T11:19:24Z",
+  "as_of_date": "2026-12-13",
+  "checked_at": "2026-12-13T03:06:13Z",
   "closed_trails": [
     {
       "area": "MANIE AREA",
@@ -103,52 +103,122 @@
       "trail": "609 Guidone pt.2"
     },
     {
-      "area": "MANIE AREA",
+      "area": "ORCO-VEZZI AREA",
       "note": "",
-      "trail": "2 Ponti Romani"
+      "trail": "133 Rocche Gianche"
     },
     {
-      "area": "MANIE AREA",
+      "area": "ORCO-VEZZI AREA",
       "note": "",
-      "trail": "4 Sentiero dei Ciechi"
+      "trail": "136 Colla San Giacomo-Rocche Gianche"
     },
     {
-      "area": "MANIE AREA",
+      "area": "ORCO-VEZZI AREA",
       "note": "",
-      "trail": "12 Polveriera"
+      "trail": "137 Variante Rocche Gianche"
     },
     {
-      "area": "MANIE AREA",
+      "area": "ORCO-VEZZI AREA",
       "note": "",
-      "trail": "14 Andrassa pt. 1"
+      "trail": "139 Tagliate"
     },
     {
-      "area": "MANIE AREA",
+      "area": "MELOGNO AREA",
       "note": "",
-      "trail": "17 Anello dell'Arma"
+      "trail": "170 Rollercoaster"
     },
     {
-      "area": "MANIE AREA",
+      "area": "MELOGNO AREA",
       "note": "",
-      "trail": "18 Cave"
+      "trail": "171 Rollercoaster-San Pantaleo"
     },
     {
-      "area": "MANIE AREA",
+      "area": "MELOGNO AREA",
       "note": "",
-      "trail": "22 Andrassa pt 2"
+      "trail": "172 Toboga di Canova Upper"
+    },
+    {
+      "area": "MELOGNO AREA",
+      "note": "",
+      "trail": "173 Toboga di Canova Lower"
+    },
+    {
+      "area": "MELOGNO AREA",
+      "note": "",
+      "trail": "174 Roll Up"
+    },
+    {
+      "area": "MELOGNO AREA",
+      "note": "",
+      "trail": "175 Collarina"
+    },
+    {
+      "area": "MADONNA DELLA GUARDIA AREA",
+      "note": "",
+      "trail": "251 Madonna della Guardia"
+    },
+    {
+      "area": "MADONNA DELLA GUARDIA AREA",
+      "note": "",
+      "trail": "253 Kill Bill 1"
+    },
+    {
+      "area": "MADONNA DELLA GUARDIA AREA",
+      "note": "",
+      "trail": "254 Kill Bill 2"
+    },
+    {
+      "area": "MADONNA DELLA GUARDIA AREA",
+      "note": "",
+      "trail": "255 Cacciatore"
+    },
+    {
+      "area": "MADONNA DELLA GUARDIA AREA",
+      "note": "",
+      "trail": "259 Collarina Originale"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "301 Vilmar"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "302 Bric Berba"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "303 Express Bridge"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "345 Karma trail"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "349 Carmo per Sempre"
+    },
+    {
+      "area": "VAL NEVA AREA",
+      "note": "",
+      "trail": "533 Tobogazzo"
     }
   ],
-  "generated_at": "2026-12-11T21:12:58Z",
+  "generated_at": "2026-12-13T03:06:13Z",
   "notices": [
     {
-      "date": "2026-12-12",
-      "text": "IN ADDITION to those already mentioned for the special hunting trip, please note that the following trails will be CLOSED on Saturday, 12th December.*********\n\nWe remind everyone to be careful of possible icy conditions along all trails.********\n\nMANIE AREA: 3 Ca du Puncin***\nSPOTORNO AREA: 291 Mao Crest***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore - 505 Pagliarina - 506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 530 Tobogazzo - 531 Trail della Foglia - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
-      "title": "TRAIL STATUS - 12th DECEMBER 2026"
+      "date": "2026-12-13",
+      "text": "IN ADDITION to those already mentioned for the hunting trip, please note that the following trails will be CLOSED on Sunday, 13th December.*********\n\nWe remind everyone to be careful of possible icy conditions along all trails.********\n\nMANIE AREA: 3 Ca du Puncin***\nSPOTORNO AREA: 291 Mao Crest***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore - 505 Pagliarina - 506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 530 Tobogazzo - 531 Trail della Foglia - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.\n\n*********************************************************************************************************************************\n\nThank you for your attention.",
+      "title": "TRAIL STATUS - 13th DECEMBER 2026"
     },
     {
-      "date": "2026-12-12",
-      "text": "Saturday, 12th December, the following trails will be CLOSED due to a special hunting trip:\n\nMANIE AREA: 2 Ponti Romani - 3 Ca du Puncin - 4 Sentiero dei Ciechi - 12 Polveriera - 14 Andrassa pt. 1 - 17 Anello dell'Arma - 18 Cave - 22 Andrassa pt 2\n\n*********************************************************************************************************************************\n\nHiking: Ponti Romani trail and the Arma delle Manie area will be affected by a hunting trip",
-      "title": "SPECIAL HUNTING TRIP - 12th DECEMBER 2026"
+      "date": "2026-12-13",
+      "text": "On Sunday, 13th December, the following trails will be CLOSED for a hunting trip:\n\nORCO-VEZZI AREA: 133 Rocche Gianche - 136 Colla San Giacomo-Rocche Gianche - 137 Variante Rocche Gianche - 139 Tagliate***\nMELOGNO AREA: 170 Rollercoaster - 171 Rollercoaster-San Pantaleo - 172 Toboga di Canova Upper - 173 Toboga di Canova Lower - 174 Roll Up - 175 Collarina***\nMADONNA DELLA GUARDIA AREA: 251 Madonna della Guardia - 253 Kill Bill 1 - 254 Kill Bill 2 - 255 Cacciatore - 259 Collarina Originale***\nSPOTORNO AREA: 301 Vilmar - 302 Bric Berba - 303 Express Bridge***\nMONTE CARMO AREA: 345 Karma trail - 349 Carmo per Sempre***\nVAL NEVA AREA: 533 Tobogazzo - 531 Trail della Foglia\n\n*********************************************************************************************************************************\n\nWe will share any updates on areas not yet included tomorrow morning.",
+      "title": "HUNTING TRIP - 13th DECEMBER, 2026"
     },
     {
       "date": "2026-11-22",
@@ -158,7 +228,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 27,
+    "closed_count": 41,
     "state": "partial"
   }
 }
