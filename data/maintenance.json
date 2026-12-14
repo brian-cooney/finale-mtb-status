@@ -1,8 +1,19 @@
 {
-  "checked_at": "2026-12-13T18:12:39Z",
-  "generated_at": "2026-12-12T11:19:24Z",
+  "checked_at": "2026-12-14T08:06:48Z",
+  "generated_at": "2026-12-14T08:06:48Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-14",
+      "post": 4225,
+      "trails": [
+        {
+          "area": "MELOGNO AREA",
+          "trail": "174 Roll Up"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4225"
+    },
     {
       "date": "2026-12-09",
       "post": 4216,
