@@ -1,8 +1,31 @@
 {
-  "checked_at": "2026-12-16T01:28:20Z",
-  "generated_at": "2026-12-16T01:28:20Z",
+  "checked_at": "2026-12-16T12:49:46Z",
+  "generated_at": "2026-12-16T12:49:46Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-16",
+      "post": 4233,
+      "trails": [
+        {
+          "area": "MELOGNO AREA",
+          "trail": "173 Toboga di Canova Lower"
+        },
+        {
+          "area": "MADONNA DELLA GUARDIA AREA",
+          "trail": "251 Madonna della Guardia"
+        },
+        {
+          "area": "MADONNA DELLA GUARDIA AREA",
+          "trail": "254 Kill Bill 2"
+        },
+        {
+          "area": "FEGLINO AREA",
+          "trail": "405 Cà Bianca"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4233"
+    },
     {
       "date": "2026-12-15",
       "post": 4228,
