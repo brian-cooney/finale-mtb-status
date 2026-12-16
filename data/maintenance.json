@@ -1,8 +1,23 @@
 {
-  "checked_at": "2026-12-15T05:28:19Z",
-  "generated_at": "2026-12-15T05:28:19Z",
+  "checked_at": "2026-12-16T01:28:20Z",
+  "generated_at": "2026-12-16T01:28:20Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-15",
+      "post": 4228,
+      "trails": [
+        {
+          "area": "SPOTORNO AREA",
+          "trail": "291 Mao Crest"
+        },
+        {
+          "area": "MONTE GROSSO AREA",
+          "trail": "378 Ruote di Pietra"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4228"
+    },
     {
       "date": "2026-12-14",
       "post": 4225,
@@ -115,29 +130,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4188"
-    },
-    {
-      "date": "2026-11-24",
-      "post": 4175,
-      "trails": [
-        {
-          "area": "MANIE AREA",
-          "trail": "Sentiero Indiano"
-        },
-        {
-          "area": "MANIE AREA",
-          "trail": "5 DH Donne"
-        },
-        {
-          "area": "MONTE CARMO AREA",
-          "trail": "342 Titalana"
-        },
-        {
-          "area": "MONTE CARMO AREA",
-          "trail": "359 Fedele alla Linea"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4175"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
