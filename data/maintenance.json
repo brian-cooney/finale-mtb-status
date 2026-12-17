@@ -1,8 +1,27 @@
 {
-  "checked_at": "2026-12-16T21:30:29Z",
-  "generated_at": "2026-12-16T12:49:46Z",
+  "checked_at": "2026-12-17T08:42:41Z",
+  "generated_at": "2026-12-17T08:42:41Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-17",
+      "post": 4237,
+      "trails": [
+        {
+          "area": "VADO LIGURE AREA",
+          "trail": "Rocca dei corvi"
+        },
+        {
+          "area": "MELOGNO AREA",
+          "trail": "173 Toboga di Canova Lower"
+        },
+        {
+          "area": "MELOGNO AREA",
+          "trail": "181 Revenant"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4237"
+    },
     {
       "date": "2026-12-16",
       "post": 4233,
