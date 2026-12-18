@@ -1,12 +1,23 @@
 {
   "as_of_date": "2026-12-18",
-  "checked_at": "2026-12-18T10:27:21Z",
-  "closed_trails": [],
-  "generated_at": "2026-12-18T10:27:21Z",
+  "checked_at": "2026-12-18T16:26:52Z",
+  "closed_trails": [
+    {
+      "area": "UPDATE",
+      "note": "",
+      "trail": "TRAIL NETWORK CLOSURE"
+    },
+    {
+      "area": "UPDATE",
+      "note": "",
+      "trail": "19th DECEMBER 2026 Please note that starting tomorrow morning, Saturday, 19th December, the following areas will be open"
+    }
+  ],
+  "generated_at": "2026-12-18T16:26:52Z",
   "notices": [
     {
       "date": "2026-12-18",
-      "text": "Due to the weather conditions and the rainfall forecast for today, the entire trail network will remain closed for the whole day today, Friday, December 18th.",
+      "text": "UPDATE: TRAIL NETWORK CLOSURE - 19th DECEMBER 2026\n\n Please note that starting tomorrow morning, Saturday, 19th December, the following areas will be open*******\n\n* MANIE AREA\n* SAN BERNARDINO AREA\n* CAPRAZOPPA AREA\n* MONTE GROSSO AREA\n* RANZI AREA\n\n All remaining areas are to be considered closed*******\n\nFurther updates may be announced tomorrow morning, depending on how weather conditions evolve********\n\nWe recommend riding the open trails with due caution. Thank you for your cooperation.",
       "title": "UPDATED TRAIL STATUS - 18th DECEMBER 2026"
     },
     {
@@ -17,7 +28,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 0,
-    "state": "closed"
+    "closed_count": 2,
+    "state": "partial"
   }
 }
