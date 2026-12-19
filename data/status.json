@@ -1,20 +1,95 @@
 {
-  "as_of_date": "2026-12-19",
-  "checked_at": "2026-12-19T11:30:07Z",
+  "as_of_date": "2026-12-20",
+  "checked_at": "2026-12-19T16:00:59Z",
   "closed_trails": [
     {
-      "area": "UPDATE",
+      "area": "SAN BERNARDINO AREA",
       "note": "",
-      "trail": "TRAIL NETWORK CLOSURE"
+      "trail": "60 Borderline"
     },
     {
-      "area": "UPDATE",
+      "area": "NATO BASE AREA",
+      "note": "second part",
+      "trail": "92 Base Nato"
+    },
+    {
+      "area": "NATO BASE AREA",
       "note": "",
-      "trail": "19th DECEMBER 2026 Please note that starting tomorrow morning, Saturday, 19th December, the following areas will be open"
+      "trail": "93 H Veloce"
+    },
+    {
+      "area": "NATO BASE AREA",
+      "note": "second part",
+      "trail": "94 Madre Natura"
+    },
+    {
+      "area": "NATO BASE AREA",
+      "note": "",
+      "trail": "96 Crestino pt.2"
+    },
+    {
+      "area": "NATO BASE AREA",
+      "note": "",
+      "trail": "101 Ingegnere"
+    },
+    {
+      "area": "ORCO-VEZZI AREA",
+      "note": "",
+      "trail": "132 Val Nava"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "300 La Folia"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "307 Zak"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "337 Scoglio di Venso"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "339 Trincea"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "340 Blu Pervinca"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "347 Gabri"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "364 Armuin, Criceto, La Cava"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "all trails in the area"
+    },
+    {
+      "area": "MONTE GROSSO AREA",
+      "note": "",
+      "trail": "all trails in the area"
     }
   ],
-  "generated_at": "2026-12-19T11:30:07Z",
+  "generated_at": "2026-12-19T16:00:59Z",
   "notices": [
+    {
+      "date": "2026-12-20",
+      "text": "On Sunday, 20th December, the following trails will be CLOSED for a hunting trip:\n\nSAN BERNARDINO AREA: 60 Borderline***\n\nNATO BASE AREA: 92 Base Nato (second part) - 93 H Veloce - 94 Madre Natura (second part) - 96 Crestino pt.2 - 101 Ingegnere***\n\nORCO-VEZZI AREA: 132 Val Nava***\n\nSPOTORNO AREA: 300 La Folia - 307 Zak***\n\nRANZI AREA: 337 Scoglio di Venso - 339 Trincea - 340 Blu Pervinca - 347 Gabri - 364 Armuin, Criceto, La Cava***\n\nMONTE CARMO AREA: all trails in the area***\n\nMONTE GROSSO AREA: all trails in the area\n\n*********************************************************************************************************************************\n\nHiking: il sentiero Val Nava e tutti i sentieri dell’area Monte Grosso saranno interessati dalla\nbattuta di caccia\n\n*********************************************************************************************************************************\n\nClimbing: all the crags next to Val Nava, along with Boragni and Cornei crags will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nWe will share any updates on areas not yet included tomorrow morning.",
+      "title": "HUNTING TRIP - 20th DECEMBER, 2026"
+    },
     {
       "date": "2026-12-19",
       "text": "UPDATE: TRAIL NETWORK CLOSURE - 19th DECEMBER 2026\n\n Please note that starting tomorrow morning, Saturday, 19th December, the following areas will be open*******\n\n* MANIE AREA\n* SAN BERNARDINO AREA\n* CAPRAZOPPA AREA\n* MONTE GROSSO AREA\n* RANZI AREA\n\n All remaining areas are to be considered closed*******\n\nFurther updates may be announced tomorrow morning, depending on how weather conditions evolve********\n\nWe recommend riding the open trails with due caution. Thank you for your cooperation.",
@@ -28,7 +103,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 2,
+    "closed_count": 16,
     "state": "partial"
   }
 }
