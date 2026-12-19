@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-18T20:43:47Z",
-  "generated_at": "2026-12-17T08:42:41Z",
+  "checked_at": "2026-12-19T00:06:24Z",
+  "generated_at": "2026-12-19T00:06:24Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -157,21 +157,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4196"
-    },
-    {
-      "date": "2026-11-27",
-      "post": 4188,
-      "trails": [
-        {
-          "area": "SAN BERNARDINO AREA",
-          "trail": "51 Dolmen"
-        },
-        {
-          "area": "CAPRAZOPPA AREA",
-          "trail": "Metanodotto - Ollewood"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4188"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
