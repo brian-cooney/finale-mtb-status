@@ -1,8 +1,23 @@
 {
-  "checked_at": "2026-12-21T07:45:44Z",
-  "generated_at": "2026-12-19T00:06:24Z",
+  "checked_at": "2026-12-21T17:35:16Z",
+  "generated_at": "2026-12-21T17:35:16Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-21",
+      "post": 4247,
+      "trails": [
+        {
+          "area": "NATO BASE AREA",
+          "trail": "95 Crestino pt. 1"
+        },
+        {
+          "area": "NATO BASE AREA",
+          "trail": "101 Ingegnere - and other trails of the area"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4247"
+    },
     {
       "date": "2026-12-17",
       "post": 4237,

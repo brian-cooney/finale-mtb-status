@@ -1,74 +1,114 @@
 {
-  "as_of_date": "2026-12-21",
-  "checked_at": "2026-12-21T07:45:44Z",
+  "as_of_date": "2026-12-22",
+  "checked_at": "2026-12-21T17:35:16Z",
   "closed_trails": [
     {
-      "area": "AREA MANIE",
+      "area": "MANIE AREA",
       "note": "",
-      "trail": "all trails in the area except 3 Ca du Puncin"
+      "trail": "3 Ca du Puncin"
     },
     {
-      "area": "AREA SAN BERNARDINO",
+      "area": "SPOTORNO AREA",
       "note": "",
-      "trail": "all trails in the area"
+      "trail": "300 La Folia"
     },
     {
-      "area": "AREA BASE NATO",
+      "area": "SPOTORNO AREA",
       "note": "",
-      "trail": "all trails in the area"
+      "trail": "307 Zak"
     },
     {
-      "area": "AREA ORCO-VEZZI",
+      "area": "MONTE CARMO AREA",
       "note": "",
-      "trail": "all trails in the area"
+      "trail": "345 Karma Trail"
     },
     {
-      "area": "AREA MELOGNO",
-      "note": "",
-      "trail": "all trails in the area"
-    },
-    {
-      "area": "AREA CAPRAZOPPA",
-      "note": "",
-      "trail": "all trails in the area"
-    },
-    {
-      "area": "AREA MADONNA DELLA GUARDIA",
-      "note": "",
-      "trail": "all trails in the area"
-    },
-    {
-      "area": "AREA RANZI",
-      "note": "",
-      "trail": "all trails in the area"
-    },
-    {
-      "area": "AREA MONTE CARMO",
-      "note": "",
-      "trail": "all trails in the area except 345 Karma Trail"
-    },
-    {
-      "area": "AREA MONTE CARMO",
+      "area": "MONTE CARMO AREA",
       "note": "",
       "trail": "352 Aleluya"
     },
     {
-      "area": "AREA MONTE GROSSO",
+      "area": "MALLARE AREA",
+      "note": "",
+      "trail": "441 Trail del Boccion"
+    },
+    {
+      "area": "MALLARE AREA",
+      "note": "",
+      "trail": "446 Carbonera"
+    },
+    {
+      "area": "MALLARE AREA",
+      "note": "",
+      "trail": "447 Black Mamba"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "501 Dondella"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "502 Cormore"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "505 Pagliarina"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "506 Avioai"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "507 Green River"
+    },
+    {
+      "area": "OSIGLIA AREA",
       "note": "",
       "trail": "all trails in the area"
     },
     {
-      "area": "AREA FEGLINO",
+      "area": "VAL NEVA AREA",
       "note": "",
-      "trail": "all trails in the area"
+      "trail": "533 Contessa"
+    },
+    {
+      "area": "VAL NEVA AREA",
+      "note": "",
+      "trail": "535 Valle Auzza"
+    },
+    {
+      "area": "VAL NEVA AREA",
+      "note": "",
+      "trail": "536 Rio"
+    },
+    {
+      "area": "VADO LIGURE AREA",
+      "note": "",
+      "trail": "607 Pineta"
+    },
+    {
+      "area": "VADO LIGURE AREA",
+      "note": "",
+      "trail": "608 Guidone"
+    },
+    {
+      "area": "VADO LIGURE AREA",
+      "note": "",
+      "trail": "609 Guidone pt.2"
     }
   ],
-  "generated_at": "2026-12-20T18:42:24Z",
+  "generated_at": "2026-12-21T17:35:16Z",
   "notices": [
     {
-      "date": "2026-12-21",
-      "text": "As weather conditions have improved, and in agreement with the Local Municipalities, please note that the following areas will be OPEN on Monday, 21st December\n\nAREA MANIE: all trails in the area except 3 Ca du Puncin***\nAREA SAN BERNARDINO: all trails in the area***\nAREA BASE NATO: all trails in the area***\nAREA ORCO-VEZZI: all trails in the area***\nAREA MELOGNO: all trails in the area***\nAREA CAPRAZOPPA: all trails in the area***\nAREA MADONNA DELLA GUARDIA: all trails in the area***\nAREA RANZI: all trails in the area***\nAREA MONTE CARMO: all trails in the area except 345 Karma Trail - 352 Aleluya***\nAREA MONTE GROSSO: all trails in the area***\nAREA FEGLINO: all trails in the area***\n\n*********************************************************************************************************************************\n\nThe following areas will remain CLOSED:\n\nAREA SPOTORNO: all trails in the area***\nAREA VADO LIGURE: all trails in the area***\nAREA MALLARE: all trails in the area***\nAREA BARDINETO: all trails in the area***\nAREA VAL NEVA: all trails in the area\n*********************************************************************************************************************************\n\nWe ask everyone to ride the trails with extra care and pay attention to the possible presence of trail builders working to fix any issues.",
-      "title": "TRAIL STATUS - 21th DECEMBER 2026"
+      "date": "2026-12-22",
+      "text": "Please note that the following trails will be CLOSED on Tuesday, 22nd December.\n\nMANIE AREA: 3 Ca du Puncin***\n\nSPOTORNO AREA: 300 La Folia - 307 Zak***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore - 505 Pagliarina - 506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 533 Contessa - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\nOSIGLIA AREA: all trails in the area***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.",
+      "title": "TRAIL STATUS - 22nd DECEMBER 2026"
     },
     {
       "date": "2026-11-22",
@@ -78,7 +118,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 12,
+    "closed_count": 20,
     "state": "partial"
   }
 }
