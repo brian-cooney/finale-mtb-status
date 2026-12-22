@@ -1,8 +1,27 @@
 {
-  "checked_at": "2026-12-22T06:55:33Z",
-  "generated_at": "2026-12-22T00:03:52Z",
+  "checked_at": "2026-12-22T14:48:03Z",
+  "generated_at": "2026-12-22T14:48:03Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-22",
+      "post": 4249,
+      "trails": [
+        {
+          "area": "MADONNA DELLA GUARDIA AREA",
+          "trail": "255 Cacciatore"
+        },
+        {
+          "area": "FEGLINO AREA",
+          "trail": "405 Cà Bianca"
+        },
+        {
+          "area": "LOANO AREA",
+          "trail": "Castagna"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4249"
+    },
     {
       "date": "2026-12-21",
       "post": 4247,
