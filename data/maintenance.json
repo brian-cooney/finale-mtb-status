@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-21T17:35:16Z",
-  "generated_at": "2026-12-21T17:35:16Z",
+  "checked_at": "2026-12-22T00:03:52Z",
+  "generated_at": "2026-12-22T00:03:52Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -157,21 +157,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4198"
-    },
-    {
-      "date": "2026-11-30",
-      "post": 4196,
-      "trails": [
-        {
-          "area": "NATO BASE AREA",
-          "trail": "all trails in the area"
-        },
-        {
-          "area": "FEGLINO AREA",
-          "trail": "406 Little Champery"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4196"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
