@@ -1,6 +1,6 @@
 {
-  "as_of_date": "2026-12-23",
-  "checked_at": "2026-12-23T15:30:41Z",
+  "as_of_date": "2026-12-24",
+  "checked_at": "2026-12-23T21:04:08Z",
   "closed_trails": [
     {
       "area": "MANIE AREA",
@@ -21,11 +21,6 @@
       "area": "MONTE CARMO AREA",
       "note": "",
       "trail": "345 Karma Trail"
-    },
-    {
-      "area": "MONTE CARMO AREA",
-      "note": "",
-      "trail": "352 Aleluya"
     },
     {
       "area": "MALLARE AREA",
@@ -103,17 +98,17 @@
       "trail": "609 Guidone pt.2"
     }
   ],
-  "generated_at": "2026-12-22T20:41:03Z",
+  "generated_at": "2026-12-23T21:04:08Z",
   "notices": [
+    {
+      "date": "2026-12-24",
+      "text": "Please note that the following trails will be CLOSED on Thursday, 24th December.\n\nMANIE AREA: 3 Ca du Puncin***\n\nSPOTORNO AREA: 300 La Folia - 307 Zak***\nMONTE CARMO AREA: 345 Karma Trail***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore -  506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 533 Contessa - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 602 Roaldo DH - 607 Pineta - 608 Guidone - 609 Guidone pt.2***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.",
+      "title": "TRAIL STATUS - 24th DECEMBER 2026"
+    },
     {
       "date": "2026-12-23",
       "text": "",
       "title": "HUNTING TRIP - 23rd DECEMBER, 2026"
-    },
-    {
-      "date": "2026-12-23",
-      "text": "Please note that the following trails will be CLOSED on Wednesday, 23rd December.\n\nMANIE AREA: 3 Ca du Puncin***\n\nSPOTORNO AREA: 300 La Folia - 307 Zak***\nMONTE CARMO AREA: 345 Karma Trail - 352 Aleluya***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore -  506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 533 Contessa - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 602 Roaldo DH - 607 Pineta - 608 Guidone - 609 Guidone pt.2***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.",
-      "title": "TRAIL STATUS - 23rd DECEMBER 2026"
     },
     {
       "date": "2026-11-22",
@@ -123,7 +118,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 20,
+    "closed_count": 19,
     "state": "partial"
   }
 }
