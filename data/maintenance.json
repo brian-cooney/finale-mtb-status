@@ -1,8 +1,19 @@
 {
-  "checked_at": "2026-12-23T01:03:02Z",
-  "generated_at": "2026-12-23T01:03:02Z",
+  "checked_at": "2026-12-23T07:37:39Z",
+  "generated_at": "2026-12-23T07:37:39Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-23",
+      "post": 4253,
+      "trails": [
+        {
+          "area": "MELOGNO AREA",
+          "trail": "171 San Pantaleo"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4253"
+    },
     {
       "date": "2026-12-22",
       "post": 4249,
