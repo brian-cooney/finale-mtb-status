@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-22T14:48:03Z",
-  "generated_at": "2026-12-22T14:48:03Z",
+  "checked_at": "2026-12-23T01:03:02Z",
+  "generated_at": "2026-12-23T01:03:02Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -157,25 +157,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4201"
-    },
-    {
-      "date": "2026-12-01",
-      "post": 4198,
-      "trails": [
-        {
-          "area": "MANIE AREA",
-          "trail": "5 DH Donne"
-        },
-        {
-          "area": "ORCO - VEZZI AREA",
-          "trail": "133 Rocche Gianche"
-        },
-        {
-          "area": "FEGLINO AREA",
-          "trail": "405 Ca Bianca"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4198"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
