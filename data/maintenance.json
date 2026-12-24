@@ -1,8 +1,31 @@
 {
-  "checked_at": "2026-12-24T01:40:09Z",
-  "generated_at": "2026-12-23T07:37:39Z",
+  "checked_at": "2026-12-24T08:19:02Z",
+  "generated_at": "2026-12-24T08:19:02Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-24",
+      "post": 4255,
+      "trails": [
+        {
+          "area": "MELOGNO AREA",
+          "trail": "170 Rollercoaster"
+        },
+        {
+          "area": "MONTE GROSSO AREA",
+          "trail": "381 Spillover"
+        },
+        {
+          "area": "FEGLINO AREA",
+          "trail": "391 Pian Marino - Ca de Cia"
+        },
+        {
+          "area": "FEGLINO AREA",
+          "trail": "405 Ca Bianca"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4255"
+    },
     {
       "date": "2026-12-23",
       "post": 4253,
