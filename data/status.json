@@ -1,95 +1,9 @@
 {
-  "as_of_date": "2026-12-25",
-  "checked_at": "2026-12-25T16:14:27Z",
-  "closed_trails": [
-    {
-      "area": "MANIE AREA",
-      "note": "",
-      "trail": "3 Ca du Puncin"
-    },
-    {
-      "area": "MONTE CARMO AREA",
-      "note": "",
-      "trail": "345 Karma Trail"
-    },
-    {
-      "area": "MALLARE AREA",
-      "note": "",
-      "trail": "441 Trail del Boccion"
-    },
-    {
-      "area": "MALLARE AREA",
-      "note": "",
-      "trail": "446 Carbonera"
-    },
-    {
-      "area": "MALLARE AREA",
-      "note": "",
-      "trail": "447 Black Mamba"
-    },
-    {
-      "area": "BARDINETO AREA",
-      "note": "",
-      "trail": "501 Dondella"
-    },
-    {
-      "area": "BARDINETO AREA",
-      "note": "",
-      "trail": "502 Cormore"
-    },
-    {
-      "area": "BARDINETO AREA",
-      "note": "",
-      "trail": "506 Avioai"
-    },
-    {
-      "area": "BARDINETO AREA",
-      "note": "",
-      "trail": "507 Green River"
-    },
-    {
-      "area": "OSIGLIA AREA",
-      "note": "",
-      "trail": "all trails in the area"
-    },
-    {
-      "area": "VAL NEVA AREA",
-      "note": "",
-      "trail": "533 Contessa"
-    },
-    {
-      "area": "VAL NEVA AREA",
-      "note": "",
-      "trail": "535 Valle Auzza"
-    },
-    {
-      "area": "VAL NEVA AREA",
-      "note": "",
-      "trail": "536 Rio"
-    },
-    {
-      "area": "VADO LIGURE AREA",
-      "note": "",
-      "trail": "607 Pineta"
-    },
-    {
-      "area": "VADO LIGURE AREA",
-      "note": "",
-      "trail": "608 Guidone"
-    },
-    {
-      "area": "VADO LIGURE AREA",
-      "note": "",
-      "trail": "609 Guidone pt.2"
-    }
-  ],
-  "generated_at": "2026-12-24T21:00:44Z",
+  "as_of_date": "2026-12-23",
+  "checked_at": "2026-12-25T21:25:38Z",
+  "closed_trails": [],
+  "generated_at": "2026-12-25T21:25:38Z",
   "notices": [
-    {
-      "date": "2026-12-25",
-      "text": "Please note that the following trails will be CLOSED on Friday, 25th December.\n\nMANIE AREA: 3 Ca du Puncin***\nMONTE CARMO AREA: 345 Karma Trail***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore -  506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 533 Contessa - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.",
-      "title": "TRAIL STATUS - 25th DECEMBER 2026"
-    },
     {
       "date": "2026-12-23",
       "text": "",
@@ -103,7 +17,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 16,
-    "state": "partial"
+    "closed_count": 0,
+    "state": "open"
   }
 }
