@@ -1,13 +1,184 @@
 {
-  "as_of_date": "2026-12-23",
-  "checked_at": "2026-12-26T14:40:57Z",
-  "closed_trails": [],
-  "generated_at": "2026-12-25T21:25:38Z",
+  "as_of_date": "2026-12-27",
+  "checked_at": "2026-12-26T19:16:33Z",
+  "closed_trails": [
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "3 Ca du Puncin"
+    },
+    {
+      "area": "SAN BERNARDINO AREA",
+      "note": "",
+      "trail": "61 Borgata Costa"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "345 Karma Trail"
+    },
+    {
+      "area": "MALLARE AREA",
+      "note": "",
+      "trail": "441 Trail del Boccion"
+    },
+    {
+      "area": "MALLARE AREA",
+      "note": "",
+      "trail": "446 Carbonera"
+    },
+    {
+      "area": "MALLARE AREA",
+      "note": "",
+      "trail": "447 Black Mamba"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "501 Dondella"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "502 Cormore"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "506 Avioai"
+    },
+    {
+      "area": "BARDINETO AREA",
+      "note": "",
+      "trail": "507 Green River"
+    },
+    {
+      "area": "OSIGLIA AREA",
+      "note": "",
+      "trail": "all trails in the area"
+    },
+    {
+      "area": "VAL NEVA AREA",
+      "note": "",
+      "trail": "533 Contessa"
+    },
+    {
+      "area": "VAL NEVA AREA",
+      "note": "",
+      "trail": "535 Valle Auzza"
+    },
+    {
+      "area": "VAL NEVA AREA",
+      "note": "",
+      "trail": "536 Rio"
+    },
+    {
+      "area": "VADO LIGURE AREA",
+      "note": "",
+      "trail": "607 Pineta"
+    },
+    {
+      "area": "VADO LIGURE AREA",
+      "note": "",
+      "trail": "608 Guidone"
+    },
+    {
+      "area": "VADO LIGURE AREA",
+      "note": "",
+      "trail": "609 Guidone pt.2"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "4 Sentiero dei Ciechi"
+    },
+    {
+      "area": "MANIE AREA",
+      "note": "",
+      "trail": "12 Polveriera"
+    },
+    {
+      "area": "SAN BERNARDINO AREA",
+      "note": "",
+      "trail": "60 Borderline"
+    },
+    {
+      "area": "NATO BASE AREA",
+      "note": "",
+      "trail": "93 H Veloce"
+    },
+    {
+      "area": "NATO BASE AREA",
+      "note": "",
+      "trail": "95 Crestino pt.1"
+    },
+    {
+      "area": "NATO BASE AREA",
+      "note": "",
+      "trail": "96 Crestino pt.2"
+    },
+    {
+      "area": "NATO BASE AREA",
+      "note": "",
+      "trail": "101 Ingegnere"
+    },
+    {
+      "area": "ORCO-VEZZI AREA",
+      "note": "",
+      "trail": "132 Val Nava"
+    },
+    {
+      "area": "ORCO-VEZZI AREA",
+      "note": "",
+      "trail": "134 Supergroppo"
+    },
+    {
+      "area": "MELOGNO AREA",
+      "note": "",
+      "trail": "177 Tagliego"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "293 Bric Colombino"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "301 Vilmar"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "302 Bric Berba"
+    },
+    {
+      "area": "SPOTORNO AREA",
+      "note": "",
+      "trail": "303 Express Bridge"
+    },
+    {
+      "area": "MONTE CARMO AREA",
+      "note": "",
+      "trail": "349 Carmo per Sempre"
+    },
+    {
+      "area": "MALLARE AREA",
+      "note": "",
+      "trail": "all trails in the area"
+    }
+  ],
+  "generated_at": "2026-12-26T19:16:33Z",
   "notices": [
     {
-      "date": "2026-12-23",
-      "text": "",
-      "title": "HUNTING TRIP - 23rd DECEMBER, 2026"
+      "date": "2026-12-27",
+      "text": "IN ADDITION to those already mentioned for the hunting trip, please note that the following trails will be CLOSED on Sunday, 27th December.\n\nMANIE AREA: 3 Ca du Puncin***\nSAN BERNARDINO AREA: 61 Borgata Costa***\nMONTE CARMO AREA: 345 Karma Trail***\nMALLARE AREA: 441 Trail del Boccion - 446 Carbonera - 447 Black Mamba***\nBARDINETO AREA: 501 Dondella - 502 Cormore -  506 Avioai - 507 Green River***\n\nOSIGLIA AREA: all trails in the area***\nVAL NEVA AREA: 533 Contessa - 535 Valle Auzza - 536 Rio***\nVADO LIGURE AREA: 607 Pineta - 608 Guidone - 609 Guidone pt.2***\n\n*********************************************************************************************************************************\n\nFor updates on trail conditions, we invite you to follow our WhatsApp channel (https://whatsapp.com/channel/0029VaBhb7TLNSZzuaz6pA3R) or our Telegram channel (https://t.me/FORliveinfo), where we post updates as soon as they become available.",
+      "title": "TRAIL STATUS - 27th DECEMBER 2026"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "On Sunday, 27th December, the following trails will be CLOSED for a hunting trip:\n\nMANIE AREA: 3 Ca du Puncin - 4 Sentiero dei Ciechi - 12 Polveriera***\nSAN BERNARDINO AREA: 60 Borderline***\nNATO BASE AREA: 93 H Veloce - 95 Crestino pt.1 - 96 Crestino pt.2 - 101 Ingegnere***\nORCO-VEZZI AREA: 132 Val Nava - 134 Supergroppo***\nMELOGNO AREA: 177 Tagliego***\nSPOTORNO AREA: 293 Bric Colombino - 301 Vilmar - 302 Bric Berba - 303 Express Bridge***\nMONTE CARMO AREA: 349 Carmo per Sempre***\nMALLARE AREA: all trails in the area\n\n*********************************************************************************************************************************\n\nHiking: Val Nava trail will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nClimbing: all the crags next to Val Nava, along with Boragni and Cornei crags, will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nWe will share any updates on areas not yet included tomorrow morning.",
+      "title": "HUNTING TRIP - 27th DECEMBER, 2026"
     },
     {
       "date": "2026-11-22",
@@ -17,7 +188,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 0,
-    "state": "open"
+    "closed_count": 33,
+    "state": "partial"
   }
 }
