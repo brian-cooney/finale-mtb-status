@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-27",
-  "checked_at": "2026-12-27T02:16:32Z",
+  "checked_at": "2026-12-27T09:12:15Z",
   "closed_trails": [
     {
       "area": "MANIE AREA",
@@ -158,9 +158,39 @@
       "trail": "303 Express Bridge"
     },
     {
-      "area": "MONTE CARMO AREA",
+      "area": "RANZI AREA",
       "note": "",
-      "trail": "349 Carmo per Sempre"
+      "trail": "337 Scoglio di Venso"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "339 Trincea"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "340 Blu Pervinca"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "347 Gabri"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "364 Armuin"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "Criveto"
+    },
+    {
+      "area": "RANZI AREA",
+      "note": "",
+      "trail": "La Cava"
     },
     {
       "area": "MALLARE AREA",
@@ -168,7 +198,7 @@
       "trail": "all trails in the area"
     }
   ],
-  "generated_at": "2026-12-26T19:16:33Z",
+  "generated_at": "2026-12-27T09:12:15Z",
   "notices": [
     {
       "date": "2026-12-27",
@@ -177,8 +207,8 @@
     },
     {
       "date": "2026-12-27",
-      "text": "On Sunday, 27th December, the following trails will be CLOSED for a hunting trip:\n\nMANIE AREA: 3 Ca du Puncin - 4 Sentiero dei Ciechi - 12 Polveriera***\nSAN BERNARDINO AREA: 60 Borderline***\nNATO BASE AREA: 93 H Veloce - 95 Crestino pt.1 - 96 Crestino pt.2 - 101 Ingegnere***\nORCO-VEZZI AREA: 132 Val Nava - 134 Supergroppo***\nMELOGNO AREA: 177 Tagliego***\nSPOTORNO AREA: 293 Bric Colombino - 301 Vilmar - 302 Bric Berba - 303 Express Bridge***\nMONTE CARMO AREA: 349 Carmo per Sempre***\nMALLARE AREA: all trails in the area\n\n*********************************************************************************************************************************\n\nHiking: Val Nava trail will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nClimbing: all the crags next to Val Nava, along with Boragni and Cornei crags, will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nWe will share any updates on areas not yet included tomorrow morning.",
-      "title": "HUNTING TRIP - 27th DECEMBER, 2026"
+      "text": "On Sunday, 27th December, the following trails will be CLOSED for a hunting trip:\n\nMANIE AREA: 3 Ca du Puncin - 4 Sentiero dei Ciechi - 12 Polveriera***\nSAN BERNARDINO AREA: 60 Borderline***\nNATO BASE AREA: 93 H Veloce - 95 Crestino pt.1 - 96 Crestino pt.2 - 101 Ingegnere***\nORCO-VEZZI AREA: 132 Val Nava - 134 Supergroppo***\nMELOGNO AREA: 177 Tagliego***\nSPOTORNO AREA: 293 Bric Colombino - 301 Vilmar - 302 Bric Berba - 303 Express Bridge***\nRANZI AREA: 337 Scoglio di Venso - 339 Trincea - 340 Blu Pervinca - 347 Gabri - 364 Armuin - Criveto - La Cava***\nMALLARE AREA: all trails in the area\n\n*********************************************************************************************************************************\n\nHiking: Val Nava trail will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nClimbing: all the crags next to Val Nava, along with Boragni and Cornei crags, will be affected by a hunting trip\n\n*********************************************************************************************************************************\n\nWe will share any updates on areas not yet included tomorrow morning.",
+      "title": "UPDATED HUNTING TRIP - 27th DECEMBER, 2026"
     },
     {
       "date": "2026-11-22",
@@ -188,7 +218,7 @@
   ],
   "source": "https://www.finaleoutdoor.com/en/live/bike",
   "summary": {
-    "closed_count": 33,
+    "closed_count": 39,
     "state": "partial"
   }
 }
