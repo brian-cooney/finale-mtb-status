@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-30T19:03:06Z",
-  "generated_at": "2026-12-29T09:51:57Z",
+  "checked_at": "2026-12-31T00:33:55Z",
+  "generated_at": "2026-12-31T00:33:55Z",
   "keep_days": 21,
   "maintained": [
     {
@@ -168,25 +168,6 @@
         }
       ],
       "url": "https://t.me/FORliveinfo/4225"
-    },
-    {
-      "date": "2026-12-09",
-      "post": 4216,
-      "trails": [
-        {
-          "area": "NATO BASE AREA",
-          "trail": "94 Madre Natura"
-        },
-        {
-          "area": "SPOTORNO AREA",
-          "trail": "301 Vilmar"
-        },
-        {
-          "area": "VADO LIGURE AREA",
-          "trail": "604 Camporosso"
-        }
-      ],
-      "url": "https://t.me/FORliveinfo/4216"
     }
   ],
   "source": "https://t.me/s/FORliveinfo"
