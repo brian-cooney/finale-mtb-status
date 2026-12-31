@@ -1,8 +1,31 @@
 {
-  "checked_at": "2026-12-31T07:42:04Z",
-  "generated_at": "2026-12-31T00:33:55Z",
+  "checked_at": "2026-12-31T15:59:32Z",
+  "generated_at": "2026-12-31T15:59:32Z",
   "keep_days": 21,
   "maintained": [
+    {
+      "date": "2026-12-31",
+      "post": 4272,
+      "trails": [
+        {
+          "area": "SAN BERNARDINO AREA",
+          "trail": "54 Cà del Vacchè"
+        },
+        {
+          "area": "MONTE GROSSO AREA",
+          "trail": "381 Spillover"
+        },
+        {
+          "area": "FEGLINO AREA",
+          "trail": "405 Cà Bianca"
+        },
+        {
+          "area": "VADO LIGURE AREA",
+          "trail": "602 Roaldo DH"
+        }
+      ],
+      "url": "https://t.me/FORliveinfo/4272"
+    },
     {
       "date": "2026-12-29",
       "post": 4268,
